@@ -1,0 +1,20 @@
+{
+  "account": {
+    "name": "허태범",
+    "email": "tbheo@wisewires.com"
+  },
+  "pop3": {
+    "host": "webmail.wisewires.com",
+    "port": 110,
+    "tls": false,
+    "user": "tbheo@wisewires.com",
+    "password": "Gjwodnjs018!"
+  },
+  "smtp": {
+    "host": "webmail.wisewires.com",
+    "port": 587,
+    "secure": false,
+    "user": "tbheo",
+    "password": "Gjwodnjs018!"
+  }
+}
